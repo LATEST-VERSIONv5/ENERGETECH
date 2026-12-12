@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Contact Us - Energe-Tech</title>
+    <style>
+        * { margin: 0; 
+        padding: 0; 
+        box-sizing: border-box;
+         }
+         
+        body { 
+        font-family: Arial, sans-serif;                     background-color: #efefef; 
+        color: #222; }
+
+        header {
+        background-color:#ffffff;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        padding: 15px 50px;
+        }
+        
+        nav { 
+        display: flex; 
+        align-items: center; 
+        gap: 30px; 
+        }
+        
+        nav a { 
+        text-decoration: none; 
+        color: #2a5674; 
+        font-size: 14px; 
+        }
+        
+        .search {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search input {
+            width: 110px;
+            padding: 8px;
+            border: 2px solid #00637c;
+        }
+
+        .search span {
+            font-size: 22px;
+            color:#00637c;
+        }
+
+        .contact { 
+        background-color: #2a5674; 
+        padding: 60px; 
+        display: flex; 
+        justify-content: center; 
+        }
+        
+        .contact-box { 
+        background: #fff; 
+        width: 100%; 
+        max-width: 520px; 
+        padding: 30px; 
+        border: 2px solid #3b2219; 
+        }
+        
+        .contact-box h2 { 
+        color: #3b2219; 
+        letter-spacing: 3px; 
+        margin-bottom: 20px; 
+        text-align: center; 
+        }
+
+        label { 
+        display: block; 
+        margin: 14px 0 6px; 
+        font-size: 14px; 
+        color: #3b2219; 
+        }
+        
+        input, textarea { 
+        width: 100%; 
+        padding: 10px; 
+        border: 2px solid #00637c; 
+        font-family: inherit; 
+        }
+        
+        textarea { 
+        height: 120px; 
+        resize: vertical; 
+        }
+
+        .error { 
+        color: #b00020; 
+        font-size: 12px; 
+        min-height: 16px; 
+        margin-top: 4px; 
+        }
+
+        button { 
+        margin-top: 20px; 
+        padding: 12px 20px; 
+        color: #fff; 
+        background-color: #00637c; 
+        border: 1px solid #fff; 
+        cursor: pointer; 
+        }
+        
+        button:hover { 
+        background-color: #efefef; 
+        color: #2a5674; 
+        border-color: #00637c; 
+        }
+
+        #status { 
+        margin-top: 15px; 
+        text-align: center; 
+        font-weight: bold; 
+        color: #00637c; 
+        }
+
+        footer {
+            background-color:#ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 30px;
+            color:#2a5674;
+            
+        }
+
+        .footer-logo {
+            font-weight: bold;
+            color:#ffffff;
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-nav a {
+            text-decoration: none;
+            color: #2a5674;
+            
+
+        footer {
+                flex-direction: column;
+                gap: 20px;
+            }
+        
+        
+    </style>
+</head>
+<body>
+
+    <header>
+        <img src="ET.png" width="150" height="80" alt="Energe-Tech">
+        <nav>
+            <a href="home.html">HOME</a>
+            <a href="ABT.html">ABOUT US</a>
+            <a href="Services (1).html">SERVICES</a>
+            <a href="contactus.html">CONTACT US</a>
+        </nav>
+        
+        <div class="search">
+            <input type="text" placeholder="Search">
+            <span>⌕</span>
+        </div>
+    </header>
+
+    <section class="contact">
+        <div class="contact-box">
+            <h2>CONTACT US</h2>
+
+            <form id="contactForm" novalidate>
+                <label for="name">Name</label>
+                <input type="text" id="name">
+                <div class="error" id="nameError"></div>
+
+                <label for="email">Email</label>
+                <input type="email" id="email">
+                <div class="error" id="emailError"></div>
+
+                <label for="message">Message</label>
+                <textarea id="message"></textarea>
+                <div class="error" id="messageError"></div>
+
+                <button type="submit">Send Message</button>
+            </form>
+
+            <p id="status"></p>
+        </div>
+    </section>
+
+    
+    <footer>
+
+        <div class="footer-logo">
+              <img src="ET.png" width="150px" height="80px">
+        </div>
+
+        <div class="footer-nav">
+            <a href="home.html">HOME</a>
+            <a href="ABT.html"> ABOUT US</a>
+            <a href="Services (1).html">SERVICES</a>
+            <a href="contactus.html">CONTACT US</a>
+        </div>
+
+        <div class="copyright">
+            Copyright © 2026
+        </div>
+
+    </footer>
+
+    <script>
+        // KEY FUNCTION 1: check every field and show an error under any that's invalid
+        function validateForm() {
+            const name = document.getElementById("name").value.trim();
+            const email = document.getElementById("email").value.trim();
+            const message = document.getElementById("message").value.trim();
+            let valid = true;
+
+            document.getElementById("nameError").textContent = "";
+            document.getElementById("emailError").textContent = "";
+            document.getElementById("messageError").textContent = "";
+
+            if (name === "") {
+                document.getElementById("nameError").textContent = "Please enter your name.";
+                valid = false;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                document.getElementById("emailError").textContent = "Please enter a valid email.";
+                valid = false;
+            }
+            if (message.length < 10) {
+                document.getElementById("messageError").textContent = "Message must be at least 10 characters.";
+                valid = false;
+            }
+            return valid;
+        }
+
+        // KEY FUNCTION 2: runs on submit, stops the page reload, validates, then confirms
+        function handleSubmit(event) {
+            event.preventDefault();
+
+            if (!validateForm()) return;
+
+            const name = document.getElementById("name").value.trim();
+            document.getElementById("status").textContent =
+                "Thank you, " + name + "! Your message has been sent.";
+            document.getElementById("contactForm").reset();
+        }
+
+        document.getElementById("contactForm").addEventListener("submit", handleSubmit);
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html>
+<head>
+    
+    <title>My Website</title>
+
+    <style>
+                      
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font: Arial, Sans-Serif;
+            background-color:#efefef;
+            color: #222;
+        }
+
+        header {
+            background-color:#ffffff;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 15px 50px;
+            
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: bold;
+            text-decoration: none;
+            color:#fff
+        }
+
+        nav {
+            display: flex;
+            align-items: center;
+            gap:30px;
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #2a5674;
+            font-size: 14px;
+        }
+
+        .search {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .search input {
+            width: 110px;
+            padding: 8px;
+            border: 2px solid #00637c;
+        }
+
+        .search span {
+            font-size: 22px;
+            color:#00637c;
+        }
+
+        .title-section {
+          background-image:url("s1.jpeg");
+          background-size: cover;
+          background-position: center;
+          background-repeat: no-repeat;
+          padding: 80px 60px;               
+          height: 250px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+
+        .title-section h1 {
+            color:#ffffff;
+            font-size: 40px;
+            letter-spacing: 5px;
+            font-weight: 500;
+        }
+
+
+        /* SERVICES */
+
+        .services {
+        
+            
+            padding: 30px 30px 30px;
+        }
+
+        .service-card {
+            
+            min-height: 150px;
+            border: 1px solid #2a5674;
+            margin-bottom: 18px;
+            padding: 18px;
+            display: flex;
+            align-items: center;
+            gap: 25px;
+        }
+
+
+        /* SECOND BOX - IMAGE ON RIGHT */
+
+        .service-card:nth-child(even) {
+            flex-direction: row-reverse;
+        }
+
+
+        /* IMAGE */
+
+        .service-image {
+            width: 180px;
+            height: 120px;
+            flex-shrink: 0;
+            border: 1px solid black;
+            position: relative;
+            overflow: hidden;
+            background: #2a5674;
+        }
+
+
+        
+
+        
+
+        /* TEXT */
+
+        .service-content {
+            flex: 1;
+        }
+
+        .service-content h2 {
+            font-size: 22px;
+            margin-bottom: 10px;
+            font-weight: 500;
+        }
+
+        .service-content p {
+            font-size: 14px;
+            line-height: 1.6;
+            max-width: 600px;
+        }
+       
+        footer {
+            background-color:#ffffff;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            gap: 30px;
+            padding: 30px;
+            color:#2a5674;
+            
+        }
+
+        .footer-logo {
+            font-weight: bold;
+            color:#ffffff;
+        }
+
+        .footer-nav {
+            display: flex;
+            gap: 30px;
+        }
+
+        .footer-nav a {
+            text-decoration: none;
+            color: #2a5674;
+            
+
+        footer {
+                flex-direction: column;
+                gap: 20px;
+            }
+        
+    </style>
+</head>
+
+<body>
+
+    
+    <header>
+
+        <div class="logo">
+            <img src="ET.png" width="150px" height="80px">
+        </div>
+
+        <nav>
+           <a href="home.html">HOME</a>
+           <a href="ABT.html"> ABOUT US</a>
+           <a href="Services (1).html">SERVICES</a>
+           <a href="contactus.html"> CONTACT US<a>
+        </nav>
+
+        <div class="search">
+            <input type="text" placeholder="Search">
+            <span>⌕</span>
+        </div>
+
+    </header>
+
+
+   
+    <section class="title-section">
+
+            <h1>
+                SERVICES
+            </h1>
+
+        </section>
+
+
+
+        <!-- SERVICES -->
+
+        <main class="services">
+
+
+            <!-- SERVICE 1 -->
+
+            <section class="service-card">
+
+
+                <div class="service-image">
+                    <img src="renewable.jpg" height="120px" width="250px">
+
+                    <div class="sun"></div>
+
+                    <div class="mountain"></div>
+
+                </div>
+
+
+                <div class="service-content">
+
+                    <h2>
+                        RENEWABLE-ENERGY
+                    </h2>
+
+                    <p>
+
+                        We provide clean energy solutions using solar panels and other renewable technologies to help reduce electricity costs and environmental impact.
+
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+
+            <!-- SERVICE 2 -->
+
+            <section class="service-card">
+
+
+                <div class="service-image">
+                                  <img src="energy-efficient.jpg" height="120px" width="250px">
+
+                    <div class="sun"></div>
+
+                    <div class="mountain"></div>
+
+                </div>
+
+
+                <div class="service-content">
+
+                    <h2>
+                        ENERGY-EFFICIENT
+                    </h2>
+
+                    <p>
+
+                         We offer energy-saving devices and smart technologies designed to reduce energy consumption while maintaining reliable performance.
+
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+
+           
+
+            <section class="service-card">
+
+
+                <div class="service-image">
+                                  <img src="smart.jpg" height="120px" width="250px">
+
+                    <div class="sun"></div>
+
+                    <div class="mountain"></div>
+
+                </div>
+
+
+                <div class="service-content">
+
+                    <h2>
+                        SMART ENERGY MANAGEMENT 
+                    </h2>
+
+                    <p>
+
+                        We provide systems that help monitor and manage energy usage, allowing users to understand their consumption and use energy more efficiently.
+                    </p>
+
+                </div>
+
+
+            </section>
+
+
+    
+    <footer>
+
+        <div class="footer-logo">
+              <img src="ET.png" width="150px" height="80px">
+        </div>
+
+        <div class="footer-nav">
+            <a href="home.html">HOME</a>
+            <a href="ABT.html">ABOUT</a>
+            <a href="Services (1).html">SERVICES</a>
+            <a href="contactus.html">CONTACT US</a>
+        </div>
+
+        <div class="copyright">
+            Copyright © 2026
+        </div>
+
+    </footer>
+
+</body>
+</html>
